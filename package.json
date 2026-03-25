@@ -1,0 +1,33 @@
+{
+  "name": "n8n-nodes-redcarbon",
+  "version": "1.0.0",
+  "description": "n8n node for RedCarbon API",
+  "keywords": [
+    "n8n-community-node-package",
+    "redcarbon",
+    "security",
+    "soar"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TUO_UTENTE/n8n-nodes-redcarbon.git"
+  },
+  "main": "dist/nodes/RedCarbon/RedCarbon.node.js",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "n8n": {
+    "nodes": [
+      "dist/nodes/RedCarbon/RedCarbon.node.js"
+    ],
+    "credentials": [
+      "dist/credentials/RedCarbonApi.credentials.js"
+    ]
+  },
+  "devDependencies": {
+    "n8n-workflow": "*",
+    "typescript": "*"
+  }
+}
